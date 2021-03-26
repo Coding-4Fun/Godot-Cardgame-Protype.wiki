@@ -1,0 +1,1 @@
+Es wird ein Kartenspiel nach dem Prinzip des Yogiho Kartenspiele erstellt. Als Thema wird hier ein klassisches Schiffe Versenken umgesetzt
